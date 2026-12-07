@@ -29,11 +29,11 @@ I’m a Computer Engineering student at Alexandria University who enjoys buildin
 
 ---
 
+
 ### 📊 GitHub Stats & Languages
 
-<p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=Moaz-Gaballah&show_icons=true&theme=tokyonight&hide_border=true" alt="Moaz's GitHub stats" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Moaz-Gaballah&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
 
+![](https://github-readme-stats.shion.dev/api?username=Moaz-Gaballah&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=Moaz-Gaballah&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Moaz-Gaballah&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
